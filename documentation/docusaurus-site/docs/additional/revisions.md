@@ -195,6 +195,7 @@ This page tracks the version history of the Visual Asset Management System (VAMS
 -   **Cosmos 3 preview thumbnail is opt-in** — The NVIDIA Cosmos 3 page says the `.previewFile.gif` thumbnail is written only when `GENERATE_PREVIEW_GIF` is `true` in the configuration body. (issue #3198)
 -   **Cosmos Predict v2.5 Video2World output name** — The NVIDIA Cosmos Predict page gives the name the v2.5 container writes, `{input file stem}_CosmosPredictV2Video2World_{timestamp}.mp4`. (issue #3203)
 -   **Cosmos Predict preview thumbnail is opt-in** — The NVIDIA Cosmos Predict page says the v2.5 `.previewFile.gif` thumbnail is written only when `GENERATE_PREVIEW_GIF` is `true` in the configuration body. (issue #3232)
+-   **Cosmos 3 notices name the Wan2.2 VAE for Nano and Super** — The notices (`NOTICE.md` and the notices page) list the `Wan2.2_VAE.pth` video tokenizer (`Wan-AI/Wan2.2-TI2V-5B`, Apache 2.0) for Cosmos3-Nano, Cosmos3-Edge and Cosmos3-Super, not only Cosmos3-Edge (issue #3179)
 
 **Known issues:**
 
